@@ -2,6 +2,8 @@
 
 # merumeru-api
 
+**English** | [日本語](./README.ja.md)
+
 **Lightweight, zero-dependency JavaScript (ESM) client for mercari.jp**
 
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
