@@ -1,0 +1,35 @@
+{
+  "name": "merumeru-api",
+  "version": "0.1.0",
+  "description": "Lightweight, zero-dependency JavaScript (ESM) client for mercari.jp inspired by take-kun/mercapi",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./proxy": "./src/util/proxy.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint --no-error-on-unmatched-pattern src test scripts example",
+    "typecheck": "tsc --noEmit -p jsconfig.json",
+    "test": "node --test test/*.test.js",
+    "test:live": "MERCAPI_LIVE_TEST=1 node --test test/live.smoke.js",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [
+    "mercari",
+    "api",
+    "dpop",
+    "esm",
+    "zero-dependency"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^18.19.130",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3"
+  }
+}

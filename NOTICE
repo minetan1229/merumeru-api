@@ -1,0 +1,10 @@
+This project (merumeru-api) is a JavaScript (ESM) re-implementation inspired by
+and referencing:
+
+  take-kun/mercapi
+  https://github.com/take-kun/mercapi
+  License: MIT License
+  Copyright (c) 2022 Take-kun
+
+The original MIT License terms apply to any referenced design, endpoint
+definitions, and test fixture structures derived from take-kun/mercapi.
